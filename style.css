@@ -1,0 +1,28 @@
+body {
+    margin: 0;
+    text-align: center;
+    background-color: #111;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    cursor: none; /* Flat cursor */
+}
+
+#menu {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+canvas {
+    display: none; /* Hidden until game starts */
+    background-color: #222;
+    border: 2px solid #fff;
+    margin: 0 auto;
+}
